@@ -2,7 +2,7 @@
 # SZMG IT hibajegykezelő – Python projektfeladat
 
 ## Hallgató
-Név: [Írd be a teljes neved]
+Név: [Szabó-Märtz Gabriella ESGASC]
 
 Monogram: SZMG
 
